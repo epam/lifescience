@@ -7,6 +7,19 @@ News
     newsfeed
     release-notes/index
 
+Indigo ELN 3.0.1 released
+-------------------------
+
+*28 December 2026*
+
+We are glad to announce that Indigo ELN 3.0.1, a bugfix version, is released.
+
+* |indigo_eln_3_0_1_notes|
+
+.. |indigo_eln_3_0_1_notes| raw:: html
+
+   <a href="indigo/eln/changelog.html" target="_blank">Release Notes</a>
+
 Indigo ELN 3.0 released
 -----------------------
 

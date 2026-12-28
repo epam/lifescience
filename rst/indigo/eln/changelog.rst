@@ -3,6 +3,20 @@
 Indigo ELN Changelog
 =====================
 
+Indigo ELN 3.0.1
+--------------------------------------------------------
+
+*28 December 2026*
+
+A bugfix release:
+
+* Reactions and molecules are drawn on frontend, to minimize differences between reaction in Reaction Scheme component and in experiment list
+* Optimized Ketcher download, page shall open faster (especially first time on slow connections)
+* Minor dependency updates
+
+If you are running your own installation of Indigo ELN, please make a backup before upgrading
+
+
 Indigo ELN 3.0
 --------------------------------------------------------
 
